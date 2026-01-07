@@ -1,0 +1,20 @@
+# Flujogramas ó diagramas de flujo de datos
+
+Los algoritmos son comunmente representados mediante pseudocodigo ó metalenguaje y el flujograma ó diagrama de flujo de Datos (DFD).
+
+Los flujogramas utilizan algunos simbolos graficos donde cada uno de ellos cumple un rol especifico
+
+| Nombre                   | Simbolo                                                                 | Descripción                                                                                                                                                           |
+| ------------------------ | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Inicio/Fin               | ![impresora](resources/img/inicio_fin.svg)                              | representa el inicio o el fin del algoritmo o interrupción programada                                                                                                 |
+| Entrada de datos         | ![entrada datos](resources/img/entrada_datos.svg)                       | se utilica para ingresar datos                                                                                                                                        |
+| Ingreso por teclado      | ![ingreso teclado](resources/img/entrada_teclado.svg)                   | se utiliza para ingresar datos por el teclado                                                                                                                         |
+| Calculo o proceso        | ![proceso](resources/img/proceso.svg)                                   | se usa para realizar cualquier tipo de operacion que pueda generar cambios de valor, formato o posición de la informacion almacenada en memoria                       |
+| Desicion o bifurcación   | ![bifurcación](resources/img/bifurcacion.svg)                           | se usa para realizar operaciones logicas o de comparación de datos, dependiento del resultado se determina por cual camino se debe seguir                             |
+| Seleccion multiple       | ![selección multiple](resources/img/seleccion_multiple.svg)             | se usa para realizar operaciones logicas o de comparación para multiples casos                                                                                        |
+| Repetición               | ![repetición](resources/img/repeticion.svg)                             | usado para repetir instrucciones dentro del algoritmo usualmente lo acompaña un conector que indica el alcance del dominio de repeticion y continuacion del algoritmo |
+| Salida por pantalla      | ![salida pantalla](resources/img/salida_pantalla.svg)                   | muestra el resultado visible en pantalla                                                                                                                              |
+| Salida por impresora     | ![salida impresora](resources/img/salida_impresora.svg)                 | muestra el resultado solo visible al ser impreso en hoja                                                                                                              |
+| Conector misma página    | ![conector misma página](resources/img/conector_misma_pagina.svg)       | sirve para enlazar dos partes separadas de un diagrama atravez de un conector de salida y otro de entrada dentro del mismo espacio de dibujo de la página             |
+| Conector distinta página | ![conector distinta página](resources/img/conector_pagina_distinta.svg) | conección entr dos puentos del organigrama situados en paginas diferentes.                                                                                            |
+| Flujo o camino           | ![flecha](resources/img/flechas.svg)                                    | indica el sentido de la ejecución de las operaciones.                                                                                                                 |
